@@ -2,8 +2,6 @@
 
 **Manpages** (abbreviation for “manual pages”) are the extensive documentation that comes preinstalled with almost all substantial UNIX-like operating systems. The command used to display them is **man**. The manpage for the uGet Download Manager breaks down the command-line parameters / options available for usage in a terminal. You can also view a similar result by running “**man uget-gtk**” or “uget-gtk –help” in your terminal.
 
-test
-
 ---
 
 ## Manpage
