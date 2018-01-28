@@ -6,78 +6,86 @@
 
 ## Manpage
 
-NAME
-       uget-gtk – a lightweight and very powerful download manager.
-SYNOPSIS
-       uget-gtk [options] [URL]
-DESCRIPTION
-   Help Options:
-       -?, –help
-              Show help options.
-       –help-all
-              Show all help options.
-       –help-gtk
-              Show GTK+ Options
-   Application Options:
-       –quiet
-              add download directly. Don’t show dialog.
+    NAME
+           uget-gtk – a lightweight and very powerful download manager.
 
-       –category-index=N
-              add download to Nth category. (default -1)
+    SYNOPSIS
+           uget-gtk [options] [URL]
 
-       –folder=FOLDER
-              placed download file in FOLDER.
+    DESCRIPTION
 
-       –filename=FILE
-              set download filename to FILE.
+       Help Options:
 
-       –user=USER
-              set both ftp and http user to USER.
+           -?, –help
+                  Show help options.
 
-       –password=PASS
-              set both ftp and http password to PASS.
+           –help-all
+                  Show all help options.
 
-       –proxy-type=N
-              set proxy type to N. (0=Don’t use)
+           –help-gtk
+                  Show GTK+ Options
 
-       –proxy-host=HOST
-              set proxy host to HOST.
+       Application Options:
 
-       –proxy-port=PORT
-              set proxy port to PORT.
+           –quiet
+                  add download directly. Don’t show dialog.
 
-       –proxy-user=USER
-              set USER as proxy username.
+           –category-index=N
+                  add download to Nth category. (default -1)
 
-       –proxy-password=PASS
-              set PASS as proxy password.
+           –folder=FOLDER
+                  placed download file in FOLDER.
 
-       –http-user=USER
-              set http user to USER.
+           –filename=FILE
+                  set download filename to FILE.
 
-       –http-password=PASS
-              set http password to PASS.
+           –user=USER
+                  set both ftp and http user to USER.
 
-       –http-referer=URL
-              include `Referer: URL’ header in HTTP request.
+           –password=PASS
+                  set both ftp and http password to PASS.
 
-       –http-cookie-data=STRING
-              load cookies from STRING.
+           –proxy-type=N
+                  set proxy type to N. (0=Don’t use)
 
-       –http-cookie-file=FILE
-              load cookies from FILE.
+           –proxy-host=HOST
+                  set proxy host to HOST.
 
-       –http-post-data=STRING
-              use the POST method; send STRING as the data.
+           –proxy-port=PORT
+                  set proxy port to PORT.
 
-       –http-post-file=FILE
-              use the POST method; send contents of FILE
+           –proxy-user=USER
+                  set USER as proxy username.
 
-       –ftp-user=USER
-              set ftp user to USER.
+           –proxy-password=PASS
+                  set PASS as proxy password.
 
-       –ftp-password=PASS
-              set ftp password to PASS.
+           –http-user=USER
+                  set http user to USER.
 
-       –display=DISPLAY
-              X display to use
+           –http-password=PASS
+                  set http password to PASS.
+
+           –http-referer=URL
+                  include `Referer: URL’ header in HTTP request.
+
+           –http-cookie-data=STRING
+                  load cookies from STRING.
+
+           –http-cookie-file=FILE
+                  load cookies from FILE.
+
+           –http-post-data=STRING
+                  use the POST method; send STRING as the data.
+
+           –http-post-file=FILE
+                  use the POST method; send contents of FILE
+
+           –ftp-user=USER
+                  set ftp user to USER.
+
+           –ftp-password=PASS
+                  set ftp password to PASS.
+
+           –display=DISPLAY
+                  X display to use
