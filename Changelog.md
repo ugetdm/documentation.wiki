@@ -306,6 +306,7 @@ This series is part of the Stable branch of uGet and started on September 7th, 2
 12. update French translation file.
 13. Fix: program crash when user deleting files.
 14. Fix minor bugs.
-Older Versions
+
+## Older Versions
 
 Unfortunately, this list is not yet complete. The process of collecting items and dates for the older versions is on-going so for now this is where the page will end. I will update this page as soon as possible.
